@@ -11,13 +11,15 @@ export class KeyProvider {
         return this._key !== null;
     }
     get promise() {
-        return new Promise((resolve) => {
+        return new Promise((resolve, reject) => {
             if (this._key) {
                 resolve(this._key);
             }
             this.builder.build().then((key) => {
                 this._key = key;
                 resolve(key);
+            }).catch((reason) => {
+                reject(reason);
             });
         });
     }

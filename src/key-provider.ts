@@ -18,7 +18,7 @@ export class KeyProvider {
     }
 
     get promise(): Promise<Key> {
-        return new Promise<Key>((resolve) => {
+        return new Promise<Key>((resolve, reject) => {
             if (this._key) {
                 resolve(this._key)
             }
@@ -26,6 +26,8 @@ export class KeyProvider {
             this.builder.build().then((key: Key) => {
                 this._key = key
                 resolve(key)
+            }).catch((reason: any) => {
+                reject(reason)
             })
         })
     }
