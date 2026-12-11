@@ -1,5 +1,18 @@
 # Changelog
 
+## 4.0.2
+
+### Fixes
+
+- JavaScript source maps (`build/*.js.map`) now embed their sources (`inlineSources`, which writes `sourcesContent`), so debuggers and bundlers can display the original TypeScript without the sources on disk.
+- The published package now includes `src/`, so the `sources` referenced by the source maps resolve. Previously webpack printed `Failed to parse source map` for this package.
+
+## 4.0.1
+
+### Additions
+
+- `TokenRequest` is now exported from the package root (non-breaking).
+
 ## 4.0.0
 
 ### Breaking changes

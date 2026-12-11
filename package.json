@@ -1,6 +1,6 @@
 {
     "name": "@code-202/jwt",
-    "version": "4.0.1",
+    "version": "4.0.2",
     "main": "build/index.js",
     "module": "build/index.js",
     "types": "build/index.d.ts",
@@ -13,7 +13,8 @@
         "./package.json": "./package.json"
     },
     "files": [
-        "build"
+        "build",
+        "src"
     ],
     "repository": "git@github.com:code-202/js-jwt.git",
     "author": "jngermon <jn.germon@code202.fr>",
