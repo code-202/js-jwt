@@ -1,8 +1,20 @@
 {
     "name": "@code-202/jwt",
-    "version": "3.0.2",
+    "version": "4.0.1",
     "main": "build/index.js",
-    "typings": "build/index",
+    "module": "build/index.js",
+    "types": "build/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./build/index.d.ts",
+            "import": "./build/index.js",
+            "default": "./build/index.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "build"
+    ],
     "repository": "git@github.com:code-202/js-jwt.git",
     "author": "jngermon <jn.germon@code202.fr>",
     "license": "MIT",
@@ -24,6 +36,7 @@
         "eslint": "^10.11.0",
         "eslint-watch": "^8.0.0",
         "jest": "^30.5.2",
+        "mobx": "^7.0.4",
         "ts-jest": "^29.4.12",
         "ts-node": "^10.9.2",
         "typescript": "^6.0.1",
@@ -33,7 +46,9 @@
         "@code-202/agent": "^4.5.0",
         "@code-202/serializer": "^1.1.0",
         "jose": "^6.2.12",
-        "mobx": "^7.0.4",
         "universal-cookie": "^8.1.2"
+    },
+    "peerDependencies": {
+        "mobx": "^7"
     }
 }
